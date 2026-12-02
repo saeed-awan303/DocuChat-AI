@@ -94,7 +94,7 @@ if "messages" in st.session_state:
             with st.chat_message("assistant"):
                 with st.spinner("Searching answer in PDF"):
                     results = st.session_state.collection.query(
-                        query_text=[user_q],
+                        query_texts=[user_q],
                         n_results=3
                     )
 
