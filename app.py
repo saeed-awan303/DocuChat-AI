@@ -112,7 +112,7 @@ if "messages" in st.session_state:
 
                     client = genai.Client(api_key=api_key)
                     response = client.models.generate_content(
-                        model=ai_model,
+                        model="gemini-3.5-flash-lite",
                         contents = prompt,
                         config=types.GenerateContentConfig(
                             temperature=0.1
