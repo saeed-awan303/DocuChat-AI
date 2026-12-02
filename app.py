@@ -71,7 +71,7 @@ if uploaded_file and "collection" not in st.session_state:
 
 #5 chat interface
 
-if "messages" in st.session_state.messages:
+if "messages" in st.session_state:
     for msg in st.session_state.messages:
         with st.chat_message(msg["role"]):
             st.markdown(msg["content"])
