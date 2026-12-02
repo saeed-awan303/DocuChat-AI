@@ -81,7 +81,7 @@ if "messages" in st.session_state:
         else:
             #user ka swal dekhaen
             with st.chat_message("user"):
-                st.mardown(user_q)
+                st.markdown(user_q)
             st.session_state.messages.append(
                 {
                     "role":"user",
