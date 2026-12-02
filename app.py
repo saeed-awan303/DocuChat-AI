@@ -98,7 +98,7 @@ if "messages" in st.session_state:
                         n_results=3
                     )
 
-                    context = "\n---\n".join(results["documents"])
+                    context = "\n---\n".join(results["documents"][0])
 
                     prompt = f"""
                     Diye gye PDF contect ko parh kr sawal ka jawab den. Ager jawab is me nahi hai toh likh den k 'ye malomat is docuement me mojood nai hain'
