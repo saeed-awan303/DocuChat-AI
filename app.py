@@ -67,7 +67,7 @@ if uploaded_file and "collection" not in st.session_state:
         collection,total_chunks = process_pdf(uploaded_file)
         st.session_state.collection = collection
         st.session_state.messages= []
-        st.sidebare.success(f"✅ PDF Ready! ({total_chunks} chunks bane)")
+        st.sidebar.success(f"✅ PDF Ready! ({total_chunks} chunks bane)")
 
 #5 chat interface
 
